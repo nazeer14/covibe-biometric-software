@@ -4,13 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="79200ede-4e04-440c-aa50-e1e3530460ff" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/nazeer/attendance/service/FileDataStoreService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/nazeer/attendance/service/FileDataStoreService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/attendance.dat" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/attendance.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/user.dat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/users.dat" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/users.dat" afterDir="false" />
-    </list>
+    <list default="true" id="79200ede-4e04-440c-aa50-e1e3530460ff" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
