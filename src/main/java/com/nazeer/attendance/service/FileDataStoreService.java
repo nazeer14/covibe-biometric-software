@@ -53,8 +53,8 @@ public class FileDataStoreService {
             accounts.addAll(List.of(
                     new Account("A1", "ADMIN",  "admin1",  "covibe@2026",  "COVIBE-HQ", "CoVibe Admin 1"),
                     new Account("A2", "ADMIN",  "admin2",  "covibe@2027",  "COVIBE-HQ", "CoVibe Admin 2"),
-                    new Account("C1", "CLIENT", "client1", "client1@2026", "CL-01",     "Client Company 1"),
-                    new Account("C2", "CLIENT", "client2", "client2@2026", "CL-02",     "Client Company 2"),
+                    new Account("C1", "CLIENT", "client1", "client1@2026", "CL-01",     "Blue Summit"),
+                    new Account("C2", "CLIENT", "client2", "client2@2026", "CL-02",     "Gray Parrot"),
                     new Account("C3", "CLIENT", "client3", "client3@2026", "CL-03",     "Client Company 3"),
                     new Account("C4", "CLIENT", "client4", "client4@2026", "CL-04",     "Client Company 4")
             ));

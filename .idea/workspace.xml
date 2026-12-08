@@ -6,7 +6,10 @@
   <component name="ChangeListManager">
     <list default="true" id="79200ede-4e04-440c-aa50-e1e3530460ff" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/nazeer/attendance/model/Employee.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/nazeer/attendance/model/Employee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/nazeer/attendance/service/FileDataStoreService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/nazeer/attendance/service/FileDataStoreService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/attendance.dat" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/attendance.dat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/user.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/users.dat" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/users.dat" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,22 +26,22 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "nazeer14"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;nazeer14&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/nazeer14/covibe-biometric-software.git",
-    "accountId": "383aa55a-9a04-4b7d-849d-c87f45cd9f6d"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/nazeer14/covibe-biometric-software.git&quot;,
+    &quot;accountId&quot;: &quot;383aa55a-9a04-4b7d-849d-c87f45cd9f6d&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 3
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="3MdB5ncYSsamJjFJDwdrwznQ5p0" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -48,6 +51,7 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "last_opened_file_path": "E:/Attandance Software/essl-attendance-manager-pro"
@@ -75,5 +79,8 @@
       <updated>1795670384266</updated>
     </task>
     <servers />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.dat" />
   </component>
 </project>
